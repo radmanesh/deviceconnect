@@ -1,13 +1,13 @@
 authlib
-Flask==2.3.2
+Flask==3.1.3
 Flask-Session
-requests==2.31.0
+requests==2.33.0
 google-auth==2.0.0
 google-auth-oauthlib==0.4.1
 requests-toolbelt==0.9.1
 pandas
 pandas_gbq
-gunicorn==20.1.0
+gunicorn==22.0.0
 python-dotenv
 flask-dance
 flask-login
